@@ -1,0 +1,558 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		6921A70B2E7B7A8B00EB535C /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 6921A6F22E7B7A8A00EB535C /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 6921A6F92E7B7A8A00EB535C;
+			remoteInfo = "Harmoniq Sync";
+		};
+		6921A7152E7B7A8B00EB535C /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 6921A6F22E7B7A8A00EB535C /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 6921A6F92E7B7A8A00EB535C;
+			remoteInfo = "Harmoniq Sync";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		6921A6FA2E7B7A8A00EB535C /* Harmoniq Sync.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Harmoniq Sync.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		6921A70A2E7B7A8B00EB535C /* Harmoniq SyncTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Harmoniq SyncTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		6921A7142E7B7A8B00EB535C /* Harmoniq SyncUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Harmoniq SyncUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		6921A6FC2E7B7A8A00EB535C /* Harmoniq Sync */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Harmoniq Sync";
+			sourceTree = "<group>";
+		};
+		6921A70D2E7B7A8B00EB535C /* Harmoniq SyncTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Harmoniq SyncTests";
+			sourceTree = "<group>";
+		};
+		6921A7172E7B7A8B00EB535C /* Harmoniq SyncUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Harmoniq SyncUITests";
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		6921A6F72E7B7A8A00EB535C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6921A7072E7B7A8B00EB535C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6921A7112E7B7A8B00EB535C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		6921A6F12E7B7A8A00EB535C = {
+			isa = PBXGroup;
+			children = (
+				6921A6FC2E7B7A8A00EB535C /* Harmoniq Sync */,
+				6921A70D2E7B7A8B00EB535C /* Harmoniq SyncTests */,
+				6921A7172E7B7A8B00EB535C /* Harmoniq SyncUITests */,
+				6921A6FB2E7B7A8A00EB535C /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		6921A6FB2E7B7A8A00EB535C /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				6921A6FA2E7B7A8A00EB535C /* Harmoniq Sync.app */,
+				6921A70A2E7B7A8B00EB535C /* Harmoniq SyncTests.xctest */,
+				6921A7142E7B7A8B00EB535C /* Harmoniq SyncUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		6921A6F92E7B7A8A00EB535C /* Harmoniq Sync */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6921A71E2E7B7A8B00EB535C /* Build configuration list for PBXNativeTarget "Harmoniq Sync" */;
+			buildPhases = (
+				6921A6F62E7B7A8A00EB535C /* Sources */,
+				6921A6F72E7B7A8A00EB535C /* Frameworks */,
+				6921A6F82E7B7A8A00EB535C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				6921A6FC2E7B7A8A00EB535C /* Harmoniq Sync */,
+			);
+			name = "Harmoniq Sync";
+			packageProductDependencies = (
+			);
+			productName = "Harmoniq Sync";
+			productReference = 6921A6FA2E7B7A8A00EB535C /* Harmoniq Sync.app */;
+			productType = "com.apple.product-type.application";
+		};
+		6921A7092E7B7A8B00EB535C /* Harmoniq SyncTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6921A7212E7B7A8B00EB535C /* Build configuration list for PBXNativeTarget "Harmoniq SyncTests" */;
+			buildPhases = (
+				6921A7062E7B7A8B00EB535C /* Sources */,
+				6921A7072E7B7A8B00EB535C /* Frameworks */,
+				6921A7082E7B7A8B00EB535C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				6921A70C2E7B7A8B00EB535C /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				6921A70D2E7B7A8B00EB535C /* Harmoniq SyncTests */,
+			);
+			name = "Harmoniq SyncTests";
+			packageProductDependencies = (
+			);
+			productName = "Harmoniq SyncTests";
+			productReference = 6921A70A2E7B7A8B00EB535C /* Harmoniq SyncTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		6921A7132E7B7A8B00EB535C /* Harmoniq SyncUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6921A7242E7B7A8B00EB535C /* Build configuration list for PBXNativeTarget "Harmoniq SyncUITests" */;
+			buildPhases = (
+				6921A7102E7B7A8B00EB535C /* Sources */,
+				6921A7112E7B7A8B00EB535C /* Frameworks */,
+				6921A7122E7B7A8B00EB535C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				6921A7162E7B7A8B00EB535C /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				6921A7172E7B7A8B00EB535C /* Harmoniq SyncUITests */,
+			);
+			name = "Harmoniq SyncUITests";
+			packageProductDependencies = (
+			);
+			productName = "Harmoniq SyncUITests";
+			productReference = 6921A7142E7B7A8B00EB535C /* Harmoniq SyncUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		6921A6F22E7B7A8A00EB535C /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1640;
+				LastUpgradeCheck = 1640;
+				TargetAttributes = {
+					6921A6F92E7B7A8A00EB535C = {
+						CreatedOnToolsVersion = 16.4;
+					};
+					6921A7092E7B7A8B00EB535C = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = 6921A6F92E7B7A8A00EB535C;
+					};
+					6921A7132E7B7A8B00EB535C = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = 6921A6F92E7B7A8A00EB535C;
+					};
+				};
+			};
+			buildConfigurationList = 6921A6F52E7B7A8A00EB535C /* Build configuration list for PBXProject "Harmoniq Sync" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 6921A6F12E7B7A8A00EB535C;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 6921A6FB2E7B7A8A00EB535C /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				6921A6F92E7B7A8A00EB535C /* Harmoniq Sync */,
+				6921A7092E7B7A8B00EB535C /* Harmoniq SyncTests */,
+				6921A7132E7B7A8B00EB535C /* Harmoniq SyncUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		6921A6F82E7B7A8A00EB535C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6921A7082E7B7A8B00EB535C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6921A7122E7B7A8B00EB535C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		6921A6F62E7B7A8A00EB535C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6921A7062E7B7A8B00EB535C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6921A7102E7B7A8B00EB535C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		6921A70C2E7B7A8B00EB535C /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 6921A6F92E7B7A8A00EB535C /* Harmoniq Sync */;
+			targetProxy = 6921A70B2E7B7A8B00EB535C /* PBXContainerItemProxy */;
+		};
+		6921A7162E7B7A8B00EB535C /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 6921A6F92E7B7A8A00EB535C /* Harmoniq Sync */;
+			targetProxy = 6921A7152E7B7A8B00EB535C /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		6921A71C2E7B7A8B00EB535C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 632DAE55B8;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.5;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		6921A71D2E7B7A8B00EB535C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 632DAE55B8;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.5;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		6921A71F2E7B7A8B00EB535C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "Harmoniq Sync/Harmoniq_Sync.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 632DAE55B8;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "PatchworksAgency.Harmoniq-Sync";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		6921A7202E7B7A8B00EB535C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "Harmoniq Sync/Harmoniq_Sync.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 632DAE55B8;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "PatchworksAgency.Harmoniq-Sync";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		6921A7222E7B7A8B00EB535C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 632DAE55B8;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "PatchworksAgency.Harmoniq-SyncTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Harmoniq Sync.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Harmoniq Sync";
+			};
+			name = Debug;
+		};
+		6921A7232E7B7A8B00EB535C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 632DAE55B8;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "PatchworksAgency.Harmoniq-SyncTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Harmoniq Sync.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Harmoniq Sync";
+			};
+			name = Release;
+		};
+		6921A7252E7B7A8B00EB535C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 632DAE55B8;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "PatchworksAgency.Harmoniq-SyncUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = "Harmoniq Sync";
+			};
+			name = Debug;
+		};
+		6921A7262E7B7A8B00EB535C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 632DAE55B8;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "PatchworksAgency.Harmoniq-SyncUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = "Harmoniq Sync";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		6921A6F52E7B7A8A00EB535C /* Build configuration list for PBXProject "Harmoniq Sync" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6921A71C2E7B7A8B00EB535C /* Debug */,
+				6921A71D2E7B7A8B00EB535C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		6921A71E2E7B7A8B00EB535C /* Build configuration list for PBXNativeTarget "Harmoniq Sync" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6921A71F2E7B7A8B00EB535C /* Debug */,
+				6921A7202E7B7A8B00EB535C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		6921A7212E7B7A8B00EB535C /* Build configuration list for PBXNativeTarget "Harmoniq SyncTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6921A7222E7B7A8B00EB535C /* Debug */,
+				6921A7232E7B7A8B00EB535C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		6921A7242E7B7A8B00EB535C /* Build configuration list for PBXNativeTarget "Harmoniq SyncUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6921A7252E7B7A8B00EB535C /* Debug */,
+				6921A7262E7B7A8B00EB535C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 6921A6F22E7B7A8A00EB535C /* Project object */;
+}
